@@ -4,7 +4,7 @@ export const projects = [
     description:
       'Desarrollo de un sitio web comercial para presentar la marca y su catálogo de fideos laminados al huevo. Los productos se gestionan desde un archivo local, sin API ni base de datos, y el sitio está servido con Node.js y Express.',
     technologies: ['React', 'Vite', 'CSS puro', 'Node.js', 'Express'],
-    demoUrl: 'https://fideos-irene.vercel.app/',
+    demoUrl: 'https://fideos-irene.pages.dev/',
   },
   {
     name: 'Match Burguer — Tienda online',
@@ -36,9 +36,11 @@ export const skillCategories = [
 
 export const education = [
   {
-    title: 'Desarrollo Full Stack',
+    title: 'Certificación Avanzada en Full Stack Developer',
     institution: 'ITBA — Becas Santander',
-    status: 'Cursando actualmente',
+    status: 'Certificado',
+    certificateUrl:
+      'https://view.pok.tech/social/9183c2a9-ec6e-477a-938f-a20257aa4567/6c1ca62aadbe0599c903ee208454ca1212b6f76bee49220d2b767346822e6ad609297beaccb105aa52126371fba24fc683279349c412543262396bc430c9f372',
   },
   {
     title: 'Professional Backend Developer',
